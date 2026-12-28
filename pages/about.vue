@@ -284,13 +284,13 @@ definePageMeta({
 });
 
 const { t, tm, rt, locale } = useI18n();
-type AboutTab = 'ceo' | 'company';
+type AboutTab = 'company' | 'ceo';
 
-const activeTab = ref<AboutTab>('ceo');
+const activeTab = ref<AboutTab>('company');
 const activeLang = computed(() => locale.value as LocaleCode);
 const aboutNavigatorItems = computed(() => [
-    { id: 'ceo', label: t('about.tab.ceo'), panelId: 'about-panel-ceo' },
     { id: 'company', label: t('about.tab.company'), panelId: 'about-panel-company' },
+    { id: 'ceo', label: t('about.tab.ceo'), panelId: 'about-panel-ceo' },
 ]);
 const list = (key: string) => {
     const message = tm(key);

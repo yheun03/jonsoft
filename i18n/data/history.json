@@ -3,6 +3,16 @@
         "year": 2026,
         "months": [
             {
+                "label": "2026.12",
+                "items": [
+                    {
+                        "ko": "‘스마트제조기술 전문기업’ 지정",
+                        "en": "Designated as a ‘Specialized Smart Manufacturing Technology Company’",
+                        "vi": "Được chỉ định là ‘Doanh nghiệp chuyên môn về công nghệ sản xuất thông minh’"
+                    }
+                ]
+            },
+            {
                 "label": "2026.11",
                 "items": [
                     {
