@@ -107,6 +107,9 @@ export default defineNuxtConfig({
     },
 
     nitro: {
+        ...(process.env.FILEZILLA_BUILD === '1' && {
+            output: { publicDir: resolve(__dirname, 'filezilla-deploy') },
+        }),
         compressPublicAssets: false,
 
         prerender: {
